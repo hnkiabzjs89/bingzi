@@ -1608,8 +1608,8 @@ html[data-theme="light"] #cursor-fx{mix-blend-mode:multiply;opacity:.72}
               <li>把 prompt 与脚本组合沉淀成模板，换一个账号可以直接套用，不必从零重来</li>
             </ul>
             <figure class="ai-clip">
-              <video src="assets/video/flow-auto.mp4" poster="assets/video/poster-flow.jpg" controls playsinline preload="none"></video>
-              <figcaption>实况 · 按关键词逐个检索（游戏策划 → 游戏策划 面试 → 数值策划），抓回高赞笔记做选题池 ／ 4 倍速</figcaption>
+              <img src="assets/video/poster-flow.jpg" alt="AI 自动化流程演示封面" loading="lazy">
+              <figcaption>演示封面 · 按关键词逐个检索并抓回高赞笔记做选题池</figcaption>
             </figure>
           </div>
         </div>
@@ -1756,7 +1756,7 @@ html[data-theme="light"] #cursor-fx{mix-blend-mode:multiply;opacity:.72}
       <div class="c-grid rv">
         <div class="c-block"><small>Email</small><a href="mailto:W13641687963@163.com">W13641687963@163.com</a></div>
         <div class="c-block"><small>Phone</small><a href="tel:13641687963">136-4168-7963</a></div>
-        <div class="c-block"><small>Resume</small><a href="assets/resume.pdf" download>下载 PDF 简历 ↓</a></div>
+        <div class="c-block"><small>Contact</small><a href="#contact">联系我 ↗</a></div>
         <div class="c-block c-time"><small>Local Time · UTC+8</small><b id="clock2">--:--:--</b><span>中国 · 上海</span></div>
       </div>
 
@@ -2246,13 +2246,13 @@ html[data-theme="light"] #cursor-fx{mix-blend-mode:multiply;opacity:.72}
 
   /* ---------------- 视频播放层 ---------------- */
   var VIDS = [
-    { src: "assets/video/clip-01.mp4", title: "《吃豆人 · 幽灵实验室》", tag: "游戏史 · 4:34",
+    { src: "", poster: "assets/video/poster-01.jpg", title: "《吃豆人 · 幽灵实验室》", tag: "游戏史 · 4:34",
       note: "章节式横版 · 左侧章节栏 + 右侧实机 + 底部字幕条" },
-    { src: "assets/video/clip-02.mp4", title: "支路可以自由，但不会把你甩进死胡同", tag: "关卡设计 · 4:06",
+    { src: "", poster: "assets/video/poster-02.jpg", title: "支路可以自由，但不会把你甩进死胡同", tag: "关卡设计 · 4:06",
       note: "同一套模板 · 支路拓扑图直接叠在实机画面右侧" },
-    { src: "assets/video/clip-03.mp4", title: "离开，再回来，回应仍在", tag: "情绪设计 · 4:40",
+    { src: "", poster: "assets/video/poster-03.jpg", title: "离开，再回来，回应仍在", tag: "情绪设计 · 4:40",
       note: "同一套模板 · CHAPTER 15，字幕条与左边栏同步换章" },
-    { src: "assets/video/clip-04.mp4", title: "玩家留下来，是因为三个需求被满足了", tag: "系统设计 · 43 段节选",
+    { src: "", poster: "assets/video/poster-04.jpg", title: "玩家留下来，是因为三个需求被满足了", tag: "系统设计 · 43 段节选",
       note: "换一套版式 · 全屏实机 + 居中大字幕 + 右下进度计数" }
   ];
   var vp = $("#vp"), vpV = $("#vp-v");
@@ -2261,7 +2261,10 @@ html[data-theme="light"] #cursor-fx{mix-blend-mode:multiply;opacity:.72}
     $("#vp-title").textContent = d.title;
     $("#vp-tag").textContent = d.tag;
     $("#vp-note").textContent = d.note;
-    vpV.src = d.src;
+    vpV.poster = d.poster || "";
+    vpV.removeAttribute("src");
+    vpV.controls = false;
+    $("#vp-note").textContent = d.note + " · 仓库版保留封面展示";
     vp.classList.add("on");
     document.body.classList.add("locked");
     var p = vpV.play();
