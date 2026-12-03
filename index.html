@@ -382,8 +382,17 @@ main{padding-block-start:clamp(58px,5.4vw,74px)}.wrap{max-width:var(--maxw);marg
   display:grid;grid-template-columns:repeat(12,1fr);
   gap:clamp(28px,3.6vw,64px) clamp(18px,2.8vw,44px);
 }
-.work-item{grid-column:1/8;display:block;text-align:left;width:100%}
+.work-item{grid-column:1/8;display:block;text-align:left;width:100%;position:relative;transform:translate3d(var(--motion-x,0),var(--motion-y,0),0);transition:transform .55s var(--ease),color .3s}
 .work-item:nth-child(even){grid-column:6/13;margin-top:clamp(0px,3.4vw,54px)}
+.work-item:focus-visible,.gal-item:focus-visible,.vid-card:focus-visible{outline:1px solid var(--accent);outline-offset:5px}
+.work-item.is-pressed .wi-fig,.gal-item.is-pressed,.vid-card.is-pressed{border-color:var(--accent)}
+.work-item.is-pressed .wi-fig img,.gal-item.is-pressed img,.vid-card.is-pressed img{transform:scale(.985)}
+.gal-item,.vid-card{transform:translate3d(var(--motion-x,0),var(--motion-y,0),0);transition:transform .55s var(--ease),border-color .35s,color .3s}
+.gal-item{position:relative}
+.gal-item.is-pressed,.vid-card.is-pressed{border-color:var(--accent)}
+@keyframes pressPulse{0%{opacity:0;transform:scale(.94)}35%{opacity:1}100%{opacity:0;transform:scale(1.015)}}
+.work-item.is-pressed::after,.gal-item.is-pressed::after,.vid-card.is-pressed::after{content:"";position:absolute;inset:0;border:1px solid var(--accent);pointer-events:none;animation:pressPulse .55s var(--ease) both}
+@media (prefers-reduced-motion:reduce){.work-item,.gal-item,.vid-card{transform:none!important;transition:none}.work-item.is-pressed::after,.gal-item.is-pressed::after,.vid-card.is-pressed::after{animation:none}}
 .wi-fig{
   position:relative;overflow:hidden;background:var(--paper);
   border:1px solid var(--line);aspect-ratio:4/3;
@@ -2126,6 +2135,32 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
       if (e.key === "ArrowLeft"){ e.preventDefault(); navLB(-1); }
       else if (e.key === "ArrowRight"){ e.preventDefault(); navLB(1); }
     }
+  });
+
+  /* ---------------- 指针反馈 ---------------- */
+  if (fine && !reduce){
+    var motionTargets = $$(".work-item, .gal-item, .vid-card");
+    motionTargets.forEach(function(el){
+      el.addEventListener("pointermove", function(e){
+        var r = el.getBoundingClientRect();
+        var dx = (e.clientX - r.left - r.width / 2) * 0.018;
+        var dy = (e.clientY - r.top - r.height / 2) * 0.018;
+        el.style.setProperty("--motion-x", dx.toFixed(2) + "px");
+        el.style.setProperty("--motion-y", dy.toFixed(2) + "px");
+      });
+      el.addEventListener("pointerleave", function(){
+        el.style.removeProperty("--motion-x");
+        el.style.removeProperty("--motion-y");
+      });
+    });
+  }
+  $$(".work-item, .gal-item, .vid-card").forEach(function(el){
+    el.addEventListener("pointerdown", function(){
+      el.classList.remove("is-pressed");
+      void el.offsetWidth;
+      el.classList.add("is-pressed");
+      setTimeout(function(){ el.classList.remove("is-pressed"); }, 620);
+    });
   });
 
   /* ---------------- 主色切换 ---------------- */
