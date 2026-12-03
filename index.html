@@ -422,6 +422,16 @@ html[data-theme="dark"] .wi-fig img{filter:brightness(.86)}
 .work-item:hover .wi-cap h3{color:var(--accent)}
 .wi-cap span{font:500 10px/1.5 var(--mono);letter-spacing:.08em;color:var(--gray);white-space:nowrap}
 .wi-sum{margin-top:9px;color:var(--gray);font-size:13.5px;line-height:1.65;max-width:52ch}
+.wi-split{display:grid;grid-template-columns:minmax(180px,.8fr) minmax(0,1.2fr);gap:clamp(18px,2.6vw,38px);align-items:start}
+.wi-split .wi-fig{aspect-ratio:auto;min-height:100%;display:flex;align-items:flex-start;justify-content:center;padding:clamp(12px,1.6vw,22px);background:var(--paper)}
+.wi-split .wi-fig img{width:100%;height:auto;object-fit:contain;filter:none}
+.wi-copy{padding-top:clamp(3px,.5vw,8px)}
+.wi-copy .mono-label{color:var(--accent);margin-bottom:12px;display:block}
+.wi-copy p{color:var(--gray);font-size:13px;line-height:1.72;margin:0 0 12px}
+.wi-copy ul{display:grid;gap:9px;margin:0;padding:0;list-style:none}
+.wi-copy li{position:relative;padding-left:16px;color:var(--gray);font-size:12.5px;line-height:1.65}
+.wi-copy li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:1px;background:var(--accent)}
+@media (max-width:760px){.wi-split{grid-template-columns:1fr}.wi-split .wi-fig{max-width:360px}}
 
 /* 账号主页截图卡：手机图 + 右侧数据 */
 .wi-fig.is-phone{
@@ -1212,7 +1222,19 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
       <div class="work-grid" id="work-grid">
 
         <button class="work-item rv" data-case="c1">
-          <div class="wi-fig"><img src="assets/portfolio-01-sop.png" alt="社群 SOP 体系文档截图" loading="lazy"></div>
+          <div class="wi-split">
+            <div class="wi-fig"><img src="assets/sop-files.png" alt="社群 SOP 配套文件清单" loading="lazy"></div>
+            <div class="wi-copy">
+              <span class="mono-label">运营链路 · 2025—2026</span>
+              <p>承接公域引流而来的游戏入行意向用户，搭建从入群激活、日常互动到答疑转化的标准化社群运营链路。</p>
+              <ul>
+                <li>沉淀 2025 / 2026 年社群 SOP 执行版与运营 SOP 模板</li>
+                <li>配套水群脚本、互动提问收集表、社群 SOP 更新表</li>
+                <li>按用户分层固化欢迎、干货、福利、答疑等标准动作</li>
+                <li>用 UE 课前准备素材表与快捷键表支撑备课和群内答疑</li>
+              </ul>
+            </div>
+          </div>
           <div class="wi-cap"><em>01</em><h3>社群 SOP 体系：把「靠人盯」变成「按版本跑」</h3><span>SOP · 知识沉淀</span></div>
           <p class="wi-sum">连续三年迭代执行版 SOP，把群运营从个人经验变成团队资产。</p>
         </button>
@@ -1731,7 +1753,7 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
       idx:"01", tag:"SOP 设计 · 知识沉淀", time:"2025 — 2026",
       title:"社群 SOP 体系：把「靠人盯」变成「按版本跑」",
       bg:"教培社群的典型死法是——人一走，群就死。我要让它不依赖某个人。",
-      img:"assets/portfolio-01-sop.png",
+      img:"assets/sop-files.png",
       steps:[
         "连续三年迭代执行版 SOP（2024 / 2025 / 2026），每版按上一版的实际卡点重写，而非年年复制",
         "按用户分层设计差异化触达动作：入群欢迎 → 日常激活 → 干货分享 → 福利活动 → 答疑 → 移交销售",
