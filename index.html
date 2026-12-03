@@ -1223,7 +1223,7 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
 
         <button class="work-item rv" data-case="c1">
           <div class="wi-split">
-            <div class="wi-fig"><img src="assets/sop-files.png" alt="社群 SOP 配套文件清单" loading="lazy"></div>
+            <div class="wi-fig"><img src="assets/sop-files.png?v=2" alt="社群 SOP 配套文件清单" loading="lazy"></div>
             <div class="wi-copy">
               <span class="mono-label">运营链路 · 2025—2026</span>
               <p>承接公域引流而来的游戏入行意向用户，搭建从入群激活、日常互动到答疑转化的标准化社群运营链路。</p>
@@ -1753,7 +1753,7 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
       idx:"01", tag:"SOP 设计 · 知识沉淀", time:"2025 — 2026",
       title:"社群 SOP 体系：把「靠人盯」变成「按版本跑」",
       bg:"教培社群的典型死法是——人一走，群就死。我要让它不依赖某个人。",
-      img:"assets/sop-files.png",
+      img:"assets/sop-files.png?v=2",
       steps:[
         "连续三年迭代执行版 SOP（2024 / 2025 / 2026），每版按上一版的实际卡点重写，而非年年复制",
         "按用户分层设计差异化触达动作：入群欢迎 → 日常激活 → 干货分享 → 福利活动 → 答疑 → 移交销售",
@@ -1969,6 +1969,9 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
       var li = document.createElement("li"); li.textContent = s; list.appendChild(li);
     });
     var img = $("#c-img");
+    img.onerror = function(){
+      if (img.getAttribute("src") !== "assets/sop-files.png?v=2") img.src = "assets/sop-files.png?v=2";
+    };
     img.classList.toggle("is-tall", !!d.tall);
     if (d.img){ img.src = d.img; img.style.display = "block"; img.alt = d.title; }
     else { img.removeAttribute("src"); img.style.display = "none"; }
