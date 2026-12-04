@@ -425,6 +425,7 @@ html[data-theme="dark"] .wi-fig img{filter:brightness(.86)}
 .wi-split{display:grid;grid-template-columns:minmax(180px,.8fr) minmax(0,1.2fr);gap:clamp(18px,2.6vw,38px);align-items:start}
 .wi-split .wi-fig{aspect-ratio:auto;min-height:100%;display:flex;align-items:flex-start;justify-content:center;padding:clamp(12px,1.6vw,22px);background:var(--paper)}
 .wi-split .wi-fig img{width:100%;height:auto;object-fit:contain;filter:none}
+.wi-split .wi-fig.is-tall img{width:auto;max-width:100%;max-height:440px;margin-inline:auto}
 .wi-copy{padding-top:clamp(3px,.5vw,8px)}
 .wi-copy .mono-label{color:var(--accent);margin-bottom:12px;display:block}
 .wi-copy p{color:var(--gray);font-size:13px;line-height:1.72;margin:0 0 12px}
@@ -1240,7 +1241,20 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
         </button>
 
         <button class="work-item rv" data-case="c2">
-          <div class="wi-fig"><img src="assets/portfolio-02-camp.png" alt="训练营全周期运营素材截图" loading="lazy"></div>
+          <div class="wi-split">
+            <div class="wi-fig is-tall"><img src="assets/camp-files.png?v=1" alt="训练营全周期配套文件清单" loading="lazy"></div>
+            <div class="wi-copy">
+              <span class="mono-label">项目全周期 · 2024—2025</span>
+              <p>围绕游戏开发 / 策划训练营，完成开营到结班的全流程社群承接与学习氛围运营。</p>
+              <ul>
+                <li>定位：覆盖游戏开发 / 策划训练营开营到结班的全流程社群承接与学习氛围运营</li>
+                <li>产出物：月度活动海报、学员中奖记录、学情问卷与满意度调查、社群 Day4 一对一学习规划</li>
+                <li>物料沉淀：销售部数据统计表、训练营素材及资料、结班通知、完课榜（外部可访问）、营期课表</li>
+                <li>运营思路：按营期节奏排布课表与物料，活动海报与中奖福利维持活跃；结班沉淀口碑与转化素材，联动销售部完成数据回传</li>
+                <li>结果：多期训练营稳定跑通，形成可复制的开营模板，学员反馈与满意度数据可追溯</li>
+              </ul>
+            </div>
+          </div>
           <div class="wi-cap"><em>02</em><h3>训练营全周期运营：从开营到结班，一条不漏</h3><span>项目全周期</span></div>
           <p class="wi-sum">10+ 个交付节点、3 个部门、上百名学员，多期稳定跑通。</p>
         </button>
@@ -1767,7 +1781,7 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
       idx:"02", tag:"项目全周期 · 培训落地", time:"2024 — 2025",
       title:"训练营全周期运营：从开营到结班，一条不漏",
       bg:"一个训练营有 10+ 个交付节点、3 个部门、上百名学员，任一环节断掉就是投诉。",
-      img:"assets/portfolio-02-camp.png",
+      img:"assets/camp-files.png?v=1",
       steps:[
         "按月排出期课表与活动节奏，提前锁定物料清单（月度海报、开营 / 结班通知、完课榜）",
         "全流程文档化：学员中奖记录、学情问卷与满意度调查、社群 Day4 一对一学习规划、销售部数据统计表",
