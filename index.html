@@ -794,7 +794,7 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
 .ai-intro .body{grid-column:9/13;align-self:end;font-size:13.5px;line-height:1.78}
 .ai-list{border-top:1px solid var(--line-2)}
 .ai-row{
-  display:grid;grid-template-columns:118px minmax(0,1fr) minmax(0,1.18fr);
+  display:grid;grid-template-columns:104px minmax(0,1fr) minmax(0,1.05fr);
   gap:clamp(16px,2.6vw,48px);
   padding:clamp(24px,3vw,46px) 0;border-bottom:1px solid var(--line);
 }
@@ -814,7 +814,7 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
 .pill i{width:5px;height:5px;border-radius:8px;background:var(--accent)}
 .pill.muted{color:var(--gray)}
 .pill.muted i{background:var(--gray-2)}
-.ai-metrics{display:flex;gap:clamp(16px,2.4vw,38px);padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.ai-metrics{display:flex;flex-wrap:wrap;gap:clamp(14px,2vw,26px);margin-top:22px}
 .ai-metrics b{display:block;font-size:clamp(21px,2.1vw,30px);line-height:1;font-weight:500;letter-spacing:-.03em}
 .ai-metrics small{display:block;margin-top:8px;font-size:11px;color:var(--gray);line-height:1.45;max-width:13ch}
 .ai-row ul li{
@@ -1508,13 +1508,13 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
             <h3>自动化小红书运营流程</h3>
             <p class="d">选题池 → 热点检索 → 文案初稿 → 多版本标题 → 发布排期，一条链路跑完。</p>
             <span class="pill"><i></i>已跑通 · 日常在用</span>
-          </div>
-          <div class="ai-body">
             <div class="ai-metrics">
               <div><b>5 步</b><small>选题到排期一条链路</small></div>
               <div><b>2 个</b><small>人工保留的口子</small></div>
               <div><b>1 套</b><small>可复用 prompt + 脚本</small></div>
             </div>
+          </div>
+          <div class="ai-body">
             <ul>
               <li>把账号运营拆成可自动化的环节：选题池生成 → 热点与竞品检索 → 文案初稿 → 标题与封面文案多版本 → 发布排期表</li>
               <li>用 Codex 把「选题表 → 文案 → 排期」串成一条流水线，人工只保留事实校验与最终发布</li>
@@ -1533,13 +1533,13 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
             <h3>自动化视频剪辑流水线</h3>
             <p class="d">切片 → 字幕 → 封面 → 批量导出，一次处理多条素材。</p>
             <span class="pill"><i></i>已跑通 · 日常在用</span>
-          </div>
-          <div class="ai-body">
             <div class="ai-metrics">
               <div><b>4 步</b><small>切片 / 字幕 / 封面 / 导出</small></div>
               <div><b>批处理</b><small>替代逐条手动剪</small></div>
               <div><b>3 统一</b><small>尺寸 · 命名 · 目录</small></div>
             </div>
+          </div>
+          <div class="ai-body">
             <ul>
               <li>把短视频制作拆成批处理环节：素材切片 → 字幕生成 → 封面合成 → 批量导出</li>
               <li>用 Claude Code 写批处理脚本，一次处理多条素材，替代逐条手动剪</li>
@@ -1554,6 +1554,7 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
             <h3>对 AI Agent 的理解：会用工具 ≠ 会设计流程</h3>
             <p class="d">知道什么活儿派给谁，也知道它会在哪里出错。</p>
             <span class="pill muted"><i></i>持续更新</span>
+                        <p class="ai-quote">我判断一个 AI 工具好不好用，只看一件事：<br>它能不能被拆成一条别人也能跑的流程。</p>
           </div>
           <div class="ai-body">
             <ul>
@@ -1561,7 +1562,6 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
               <li>摸清了 Agent 的边界：什么时候它缺上下文、什么时候它会一本正经地编、哪个环节必须留人工校验口</li>
               <li>能把一个模糊需求拆成「输入 → 处理 → 输出」三段，写成别人照着也能跑的文档</li>
             </ul>
-            <p class="ai-quote">我判断一个 AI 工具好不好用，只看一件事：<br>它能不能被拆成一条别人也能跑的流程。</p>
           </div>
         </div>
 
