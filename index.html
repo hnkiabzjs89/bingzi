@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>吴晓萍 — 社群与项目运营 · Portfolio 2026</title>
 <meta name="description" content="社群与项目运营一年多，做过 2000+ 学员的社群承接、跨年度 SOP 体系、训练营全周期执行；用 Codex 与 Claude Code 把运营工作重写成两条自动化流水线，另附 18 张自排版封面物料与 4 条自剪短片。">
-<meta name="theme-color" content="#EDEEF4">
+<meta name="theme-color" content="#F7F8FA">
 <meta property="og:type" content="website">
 <meta property="og:title" content="吴晓萍 — 社群与项目运营 · Portfolio 2026">
 <meta property="og:description" content="让项目有人跟，让社区有人应，让活动有人落，让档案有人归。运营七条基本功 + 六个带数字的案例 + 18 张自排版视觉物料 + 4 条自剪短片 + 两条 AI 自动化流水线。">
@@ -21,14 +21,14 @@
    0. TOKENS
    ============================================================ */
 :root{
-  --bg:#EDEEF4;
-  --paper:#F7F7FA;
+  --bg:#F6F8FB;
+  --paper:#FFFFFF;
   --ink:#0B0B0E;
-  --gray:#63667A;
-  --gray-2:#8C8FA2;
-  --line:rgba(11,11,14,.12);
-  --line-2:rgba(11,11,14,.24);
-  --accent:#FF0055;
+  --gray:#5B6074;
+  --gray-2:#878CA0;
+  --line:rgba(11,11,14,.10);
+  --line-2:rgba(11,11,14,.2);
+  --accent:#E11D48;
   --pad:clamp(18px,3.2vw,58px);
   --maxw:1680px;
   --ease:cubic-bezier(.16,1,.3,1);
@@ -43,7 +43,7 @@ html[data-theme="dark"]{
   --gray-2:#71778A;
   --line:rgba(255,255,255,.12);
   --line-2:rgba(255,255,255,.24);
-  --accent:#FF2D6B;
+  --accent:#FF4D6A;
 }
 
 /* ============================================================
@@ -434,6 +434,38 @@ html[data-theme="dark"] .wi-fig img{filter:brightness(.86)}
 .wi-copy li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:1px;background:var(--accent)}
 @media (max-width:760px){.wi-split{grid-template-columns:1fr}.wi-split .wi-fig{max-width:360px}}
 
+/* 文件清单：文字列表（替代截图） */
+.file-list{
+  background:var(--paper);border:1px solid var(--line);padding:clamp(12px,1.5vw,18px);
+  display:flex;flex-direction:column;gap:0;
+}
+.file-list .fl-head{
+  display:flex;align-items:center;justify-content:space-between;
+  padding-bottom:10px;margin-bottom:4px;border-bottom:1px solid var(--line-2);
+  font:500 9.5px/1 var(--mono);letter-spacing:.14em;color:var(--accent);text-transform:uppercase;
+}
+.file-list .fl-head span{color:var(--gray-2)}
+.file-list ul{list-style:none;margin:0;padding:0}
+.file-list li{
+  display:flex;align-items:center;gap:9px;padding:7px 0;
+  border-bottom:1px solid var(--line);font-size:12px;color:var(--ink);line-height:1.35;
+}
+.file-list li:last-child{border-bottom:0}
+.file-list .fl-ico{
+  flex:0 0 18px;width:18px;height:18px;border-radius:3px;
+  display:grid;place-items:center;font:600 8px/1 var(--mono);
+  background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);
+}
+.file-list .fl-ico.xls{background:rgba(22,163,74,.12);color:#16A34A}
+.file-list .fl-ico.zip{background:rgba(124,58,237,.12);color:#7C3AED}
+.file-list .fl-ico.doc{background:rgba(37,99,235,.12);color:#2563EB}
+.file-list .fl-tag{
+  margin-left:auto;flex:0 0 auto;font:500 9px/1 var(--mono);letter-spacing:.06em;
+  color:var(--gray-2);padding:3px 5px;border:1px solid var(--line);border-radius:2px;
+}
+.case-file-list{margin:0 0 18px}
+@media (max-width:760px){.file-list{max-width:420px}}
+
 /* 账号主页截图卡：手机图 + 右侧数据 */
 .wi-fig.is-phone{
   display:flex;align-items:center;justify-content:center;gap:clamp(16px,2.6vw,42px);
@@ -555,7 +587,7 @@ html[data-theme="dark"] .gal-item img{filter:brightness(.86)}
   display:grid;grid-template-columns:repeat(12,1fr);
   gap:clamp(26px,3.6vw,64px) clamp(15px,2.6vw,44px);
 }
-.vid-card{grid-column:1/8;display:block;text-align:left;width:100%;padding:0}
+.vid-card{grid-column:1/8;display:block;text-align:left;width:100%;padding:0;overflow:hidden}
 .vid-card:nth-child(2){grid-column:8/13;margin-top:clamp(0px,3vw,44px)}
 .vid-card:nth-child(3){grid-column:1/6}
 .vid-card:nth-child(4){grid-column:6/13;margin-top:clamp(0px,3vw,44px)}
@@ -916,7 +948,8 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
    ============================================================ */
 
 .nowrap{white-space:nowrap}
-.c-h2{margin-bottom:clamp(34px,4.4vw,72px);
+@media (max-width:389px){.nowrap{white-space:normal}}
+.c-h2{max-width:24ch;margin-bottom:clamp(34px,4.4vw,72px);
 }
 .c-grid{
   display:grid;grid-template-columns:repeat(12,1fr);
@@ -1033,6 +1066,125 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
   .clock i,.hero-meta .avail i{animation:none}
   #loader{display:none}
 }
+/* ============================================================
+   11. HUD INTERACTION SKIN
+   ============================================================ */
+:root{--hud:#00E0FF}
+html[data-theme="light"] body{background-image:linear-gradient(rgba(11,11,14,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(11,11,14,.045) 1px,transparent 1px)}
+html[data-theme="dark"] body{background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px)}
+body{background-size:72px 72px;background-position:0 0}
+#prog{box-shadow:0 0 14px var(--accent),0 0 4px var(--accent)}
+.head-mid::before{content:"";width:5px;height:5px;flex:0 0 5px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent);animation:hudPulse 2.4s ease-in-out infinite}
+@keyframes hudPulse{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
+.work-item,.vid-card{position:relative}
+.work-item::before,.gal-item::before,.vid-card::before{
+  content:"";position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;
+  transition:opacity .32s var(--ease);
+  background:
+    linear-gradient(var(--accent),var(--accent)) left top/18px 1px no-repeat,
+    linear-gradient(var(--accent),var(--accent)) left top/1px 18px no-repeat,
+    linear-gradient(var(--accent),var(--accent)) right top/18px 1px no-repeat,
+    linear-gradient(var(--accent),var(--accent)) right top/1px 18px no-repeat,
+    linear-gradient(var(--accent),var(--accent)) left bottom/18px 1px no-repeat,
+    linear-gradient(var(--accent),var(--accent)) left bottom/1px 18px no-repeat,
+    linear-gradient(var(--accent),var(--accent)) right bottom/18px 1px no-repeat,
+    linear-gradient(var(--accent),var(--accent)) right bottom/1px 18px no-repeat;
+}
+.work-item:hover::before,.work-item:focus-visible::before,.gal-item:hover::before,.gal-item:focus-visible::before,.vid-card:hover::before,.vid-card:focus-visible::before{opacity:1}
+.hud-chip{
+  position:absolute;top:12px;right:12px;z-index:4;
+  padding:6px 9px;border:1px solid var(--accent);
+  background:color-mix(in srgb,var(--bg) 86%,transparent);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  font:500 9.5px/1 var(--mono);letter-spacing:.14em;color:var(--accent);
+  opacity:0;transform:translateY(6px);pointer-events:none;
+  transition:opacity .28s var(--ease),transform .28s var(--ease);
+}
+.work-item:hover .hud-chip,.work-item:focus-visible .hud-chip,.gal-item:hover .hud-chip,.gal-item:focus-visible .hud-chip,.vid-card:hover .hud-chip,.vid-card:focus-visible .hud-chip{opacity:1;transform:none}
+.side a{position:relative}
+.side a.on::before{content:"";position:absolute;right:-22px;top:50%;width:4px;height:4px;margin-top:-2px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+.case-x:hover,.lb-x:hover{border-color:var(--accent);color:var(--accent)}
+.hud-toast{
+  position:fixed;left:50%;bottom:28px;z-index:1200;
+  padding:10px 16px;border:1px solid var(--accent);
+  background:color-mix(in srgb,var(--bg) 90%,transparent);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  font:500 10px/1 var(--mono);letter-spacing:.14em;color:var(--accent);
+  opacity:0;transform:translate(-50%,14px);pointer-events:none;
+  transition:opacity .3s,transform .3s var(--ease);
+}
+.hud-toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.head-mid::before{animation:none}.hud-toast{transition:none}}
+
+/* ============================================================
+   12. CINEMATIC LAYER — 宽银幕 / 暗角 / 胶片颗粒 / 对焦入场
+   ============================================================ */
+.cine{position:fixed;inset:0;z-index:940;pointer-events:none;overflow:hidden}
+.cine i{position:absolute;display:block;pointer-events:none}
+.cine-bar{left:0;right:0;height:clamp(8px,1.05vw,16px);background:#E4E8EF}
+html[data-theme="dark"] .cine-bar{background:#050507}
+.cine-bar-t{top:0;border-bottom:1px solid rgba(225,29,72,.22)}
+.cine-bar-b{bottom:0;border-top:1px solid rgba(225,29,72,.22)}
+.cine-vig{
+  inset:0;
+  background:radial-gradient(ellipse 92% 86% at 50% 44%,transparent 44%,rgba(0,0,0,.58) 100%);
+  animation:cineFlicker 5.5s steps(2,end) infinite;
+}
+html[data-theme="light"] .cine-vig{background:radial-gradient(ellipse 92% 86% at 50% 44%,transparent 58%,rgba(11,11,14,.09) 100%)}
+@keyframes cineFlicker{0%,100%{opacity:1}50%{opacity:.94}}
+.cine-grain{
+  inset:-120px;
+  opacity:.045;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:cineGrain .7s steps(4,end) infinite;
+}
+@keyframes cineGrain{
+  0%{transform:translate(0,0)}25%{transform:translate(-38px,26px)}
+  50%{transform:translate(24px,-34px)}75%{transform:translate(-22px,-18px)}100%{transform:translate(32px,22px)}
+}
+.display .ln>span{animation:filmFocus 1.5s var(--ease) both}
+@keyframes filmFocus{
+  from{transform:translateY(108%);filter:blur(13px);opacity:.15}
+  to{transform:translateY(0);filter:blur(0);opacity:1}
+}
+.display{animation:filmPush 2.4s var(--ease) both}
+@keyframes filmPush{from{transform:scale(1.035)}to{transform:scale(1)}}
+.display em::after{animation-delay:1.2s}
+html[data-theme="dark"] #loader{background:#0E0F13;color:#F1F2F7}
+html[data-theme="dark"] .ld-line{background:rgba(255,255,255,.22)}
+html[data-theme="dark"] .ld-line i{background:#F1F2F7}
+
+/* 图片电影渐显：从下往上揭开 + 一次横向扫光 */
+.film-pending{opacity:0;clip-path:inset(0 0 100% 0);filter:blur(9px);transition:opacity 1.05s var(--ease),clip-path 1.25s var(--ease),filter 1.1s var(--ease)}
+.film-pending.film-in{opacity:1;clip-path:inset(0 0 0 0);filter:blur(0)}
+.cine-scan{
+  position:absolute;inset:0;z-index:5;pointer-events:none;
+  background:linear-gradient(105deg,transparent 36%,rgba(225,29,72,.40) 50%,transparent 64%);
+  transform:translateX(-130%);opacity:0;
+}
+.film-in .cine-scan{animation:cineScan 1.7s var(--ease) 0s both}
+@keyframes cineScan{
+  0%{transform:translateX(-130%);opacity:0}
+  15%{opacity:1}
+  85%{opacity:.9}
+  100%{transform:translateX(130%);opacity:0}
+}
+.case-img.case-film{animation:caseFilm 1.15s var(--ease) both}
+@keyframes caseFilm{
+  from{opacity:0;clip-path:inset(0 0 100% 0)}
+  to{opacity:1;clip-path:inset(0 0 0 0)}
+}
+@media (max-width:640px){
+  .cine-vig{background:radial-gradient(ellipse 100% 92% at 50% 46%,transparent 52%,rgba(0,0,0,.42) 100%)}
+  html[data-theme="light"] .cine-vig{background:radial-gradient(ellipse 100% 92% at 50% 46%,transparent 62%,rgba(11,11,14,.07) 100%)}
+}
+@media (prefers-reduced-motion:reduce){
+  .cine-vig,.cine-grain,.display,.display .ln>span{animation:none}
+  .display .ln>span{filter:none;opacity:1}
+  .film-pending{opacity:1;clip-path:none;filter:none;transition:none}
+  .cine-scan,.case-img.case-film{animation:none}
+}
+
 </style>
 </head>
 <body>
@@ -1046,6 +1198,11 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
 </div>
 
 <div id="prog"></div>
+
+<div class="cine" aria-hidden="true">
+  <i class="cine-bar cine-bar-t"></i><i class="cine-bar cine-bar-b"></i>
+  <i class="cine-vig"></i><i class="cine-grain"></i>
+</div>
 
 <header class="site-head" id="head">
   <div class="head-in">
@@ -1225,7 +1382,20 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
 
         <button class="work-item rv" data-case="c1">
           <div class="wi-split">
-            <div class="wi-fig"><img src="assets/sop-files.png?v=3" alt="社群 SOP 配套文件清单" loading="lazy"></div>
+            <div class="file-list">
+              <div class="fl-head">归档文件清单 <span>09 项</span></div>
+              <ul>
+                <li><i class="fl-ico doc">W</i>2024年-社群sop执行版</li>
+                <li><i class="fl-ico doc">W</i>2025年-社群sop执行版</li>
+                <li><i class="fl-ico doc">W</i>2026年-社群sop执行版</li>
+                <li><i class="fl-ico doc">W</i>社群运营SOP模板</li>
+                <li><i class="fl-ico doc">W</i>水群脚本</li>
+                <li><i class="fl-ico xls">X</i>UE课前准备素材表（待排版）</li>
+                <li><i class="fl-ico xls">X</i>Unreal Engine（UE）常用快捷键表</li>
+                <li><i class="fl-ico xls">X</i>互动提问收集</li>
+                <li><i class="fl-ico xls">X</i>社群SOP更新表</li>
+              </ul>
+            </div>
             <div class="wi-copy">
               <span class="mono-label">运营链路 · 2025—2026</span>
               <p>承接公域引流而来的游戏入行意向用户，搭建从入群激活、日常互动到答疑转化的标准化社群运营链路。</p>
@@ -1243,7 +1413,21 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
 
         <button class="work-item rv" data-case="c2">
           <div class="wi-split">
-            <div class="wi-fig is-tall"><img src="assets/camp-files.png?v=1" alt="训练营全周期配套文件清单" loading="lazy"></div>
+            <div class="file-list">
+              <div class="fl-head">归档文件清单 <span>10 项</span></div>
+              <ul>
+                <li><i class="fl-ico doc">W</i>月度活动海报</li>
+                <li><i class="fl-ico xls">X</i>学员中奖记录</li>
+                <li><i class="fl-ico xls">X</i>学情问卷&amp;满意度调查</li>
+                <li><i class="fl-ico doc">W</i>社群 Day4 一对一学习规划</li>
+                <li><i class="fl-ico xls">X</i>销售部数据统计表</li>
+                <li><i class="fl-ico doc">W</i>训练营相关素材及资料</li>
+                <li><i class="fl-ico zip">Z</i>kdqs.7z</li>
+                <li><i class="fl-ico doc">W</i>结班通知.docx</li>
+                <li><i class="fl-ico xls">X</i>完课榜<span class="fl-tag">外部可访问</span></li>
+                <li><i class="fl-ico xls">X</i>训练营物料</li>
+              </ul>
+            </div>
             <div class="wi-copy">
               <span class="mono-label">项目全周期 · 2024—2025</span>
               <p>围绕游戏开发 / 策划训练营，完成开营到结班的全流程社群承接与学习氛围运营。</p>
@@ -1262,7 +1446,7 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
 
         <button class="work-item rv" data-case="c3">
           <div class="wi-fig is-phone">
-            <img src="assets/account-xhs.jpg" alt="小红书账号「育界 VipSkill 游戏入行培训」主页：2744 粉丝、3.9 万获赞与收藏" loading="lazy">
+            <img src="assets/account-xhs-crop.jpg?v=1" alt="小红书账号「育界 VipSkill 游戏入行培训」主页：2744 粉丝、3.9 万获赞与收藏" loading="lazy">
             <ul class="ph-stat">
               <li class="ph-hd">小红书 · 2026.06 起</li>
               <li><b>2744</b><i>粉丝</i></li>
@@ -1276,16 +1460,15 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
 
         <button class="work-item rv" data-case="c4">
           <div class="wi-fig is-phone">
-            <img src="assets/account-douyin.jpg" alt="抖音账号「教策划的画饼人」主页：907 粉丝、4166 获赞" loading="lazy">
+            <img src="assets/account-douyin-crop.jpg?v=1" alt="抖音账号「教策划的画饼人」主页：907 粉丝、4166 获赞" loading="lazy">
             <ul class="ph-stat">
               <li class="ph-hd">抖音 · 2026.08 起</li>
-              <li><b>907</b><i>粉丝</i></li>
+              <li><b>907</b><i>账号粉丝</i></li>
               <li><b>4166</b><i>累计获赞</i></li>
-              <li><b>5.1 万</b><i>置顶内容播放</i></li>
             </ul>
           </div>
           <div class="wi-cap"><em>04</em><h3>抖音账号：把专业知识做成愿意看完的短视频</h3><span>短视频 · 视觉包装</span></div>
-          <p class="wi-sum">粉丝 907，累计获赞 4166，置顶自学向内容播放 5.1 万。</p>
+          <p class="wi-sum">907 粉丝的个人号，累计获赞 4166，持续输出游戏策划自学向内容。</p>
         </button>
 
         <button class="work-item rv" data-case="c5">
@@ -1697,6 +1880,7 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
     </div>
     <p class="case-bg" id="c-bg">—</p>
     <img class="case-img" id="c-img" alt="">
+    <div class="case-file-list file-list" id="c-files" hidden></div>
     <div class="case-cols">
       <div><h4>我做了什么</h4><ul id="c-steps"></ul></div>
       <div><h4>结果</h4><p class="case-res" id="c-result">—</p><p class="case-map" id="c-map">—</p></div>
@@ -1746,6 +1930,7 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
   </div>
 </div>
 
+<div class="hud-toast" id="hud-toast" aria-live="polite"></div>
 <script>
 (function(){
   "use strict";
@@ -1761,7 +1946,11 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
       idx:"01", tag:"SOP 设计 · 知识沉淀", time:"2025 — 2026",
       title:"社群 SOP 体系：把「靠人盯」变成「按版本跑」",
       bg:"教培社群的典型死法是——人一走，群就死。我要让它不依赖某个人。",
-      img:"assets/sop-files.png?v=3",
+      files:[
+        ["2024年-社群sop执行版","doc"],["2025年-社群sop执行版","doc"],["2026年-社群sop执行版","doc"],
+        ["社群运营SOP模板","doc"],["水群脚本","doc"],["UE课前准备素材表（待排版）","xls"],
+        ["Unreal Engine（UE）常用快捷键表","xls"],["互动提问收集","xls"],["社群SOP更新表","xls"]
+      ],
       steps:[
         "连续三年迭代执行版 SOP（2024 / 2025 / 2026），每版按上一版的实际卡点重写，而非年年复制",
         "按用户分层设计差异化触达动作：入群欢迎 → 日常激活 → 干货分享 → 福利活动 → 答疑 → 移交销售",
@@ -1775,7 +1964,11 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
       idx:"02", tag:"项目全周期 · 培训落地", time:"2024 — 2025",
       title:"训练营全周期运营：从开营到结班，一条不漏",
       bg:"一个训练营有 10+ 个交付节点、3 个部门、上百名学员，任一环节断掉就是投诉。",
-      img:"assets/camp-files.png?v=1",
+      files:[
+        ["月度活动海报","doc"],["学员中奖记录","xls"],["学情问卷&满意度调查","xls"],
+        ["社群 Day4 一对一学习规划","doc"],["销售部数据统计表","xls"],["训练营相关素材及资料","doc"],
+        ["kdqs.7z","zip"],["结班通知.docx","doc"],["完课榜（外部可访问）","xls","外部可访问"],["训练营物料","xls"]
+      ],
       steps:[
         "按月排出期课表与活动节奏，提前锁定物料清单（月度海报、开营 / 结班通知、完课榜）",
         "全流程文档化：学员中奖记录、学情问卷与满意度调查、社群 Day4 一对一学习规划、销售部数据统计表",
@@ -1789,7 +1982,7 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
       idx:"03", tag:"内容运营 · 降维表达", time:"2026.06 — 至今",
       title:"小红书账号：把陌生领域讲成新人看得懂的内容",
       bg:"机构号「育界 VipSkill 游戏入行培训」，认证主体成都育界教育科技。受众是想进游戏行业、但连岗位都分不清的零基础学习者。",
-      img:"assets/account-xhs.jpg", tall:true,
+      img:"assets/account-xhs-crop.jpg?v=1", tall:false,
       steps:[
         "独立负责账号定位、选题、撰稿、排版、发布全链路，累计产出约 180 条内容，图文为主、短视频与干货海报搭配",
         "选题锁定入行真实痛点，跑成五条固定线：岗位协作科普、游戏策划拆解、入行避坑、学习路线、训练营活动",
@@ -1797,21 +1990,21 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
         "置顶位留给重点训练营（三天做出游戏拆解案），用活动内容把公域流量接进社群，由后端完成咨询与转化",
         "11 月起把选题发散、初稿、标题多版本、排期表接进 Codex 流水线，人工只保留事实校验与最终发布"
       ],
-      result:"粉丝 2744、获赞与收藏 3.9 万；置顶视频单条播放 1.5 万，成为训练营稳定的咨询入口。",
+      result:"粉丝 2744、获赞与收藏 3.9 万；置顶内容成为训练营稳定的咨询入口。",
       map:"基本功 01 内容更新 · 06 对外传播素材"
     },
     c4:{
       idx:"04", tag:"短视频 · 视觉包装", time:"2026.08 — 至今",
       title:"抖音账号：把专业知识做成愿意看完的短视频",
       bg:"同一批受众，不同的内容消费习惯。图文讲不清的要用视频讲——于是开了个人号「教策划的画饼人」。",
-      img:"assets/account-douyin.jpg", tall:true,
+      img:"assets/account-douyin-crop.jpg?v=1", tall:false,
       steps:[
         "独立运营「教策划的画饼人」，定位游戏策划自学赛道，拆解学习方法、岗位方向，帮小白避开学习弯路",
         "二次元风格封面 + 悬念式标题（「全 3D 做不起，纯 2D 又不甘心」「60 原石不香，抽卡却上瘾？」），先把「点开」这一步解决掉",
         "内容口径只讲能落地的方法与岗位真相，不承诺结果；置顶留给自学向爆款，作为新访客的第一入口",
         "视频生产已用 Claude Code 做成批处理流水线（切片 / 字幕 / 封面 / 导出），见 AI 实践"
       ],
-      result:"粉丝 907、累计获赞 4166；置顶自学向内容播放 5.1 万，验证了「趣味包装 + 硬核内容」的组合有效。",
+      result:"907 粉丝、累计获赞 4166；置顶内容成为新访客的自学入口，验证了「趣味包装 + 硬核内容」的组合有效。",
       map:"基本功 01 内容更新 · 06 对外传播"
     },
     c5:{
@@ -1910,6 +2103,26 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
     rvs.forEach(function(el){ el.classList.add("in"); });
   }
 
+  /* ---------------- 图片电影渐显 ---------------- */
+  var filmEls = $$(".wi-fig,.gal-item,.vid-card");
+  filmEls.forEach(function(el){
+    if (!reduce) el.classList.add("film-pending");
+    if (!el.querySelector(".cine-scan")){
+      var scan = document.createElement("i"); scan.className = "cine-scan"; el.appendChild(scan);
+    }
+  });
+  if ("IntersectionObserver" in window && !reduce){
+    var ioFilm = new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add("film-in"); ioFilm.unobserve(en.target); }
+      });
+    }, {rootMargin:"0px 0px -6% 0px", threshold:0.08});
+    filmEls.forEach(function(el){ ioFilm.observe(el); });
+    setTimeout(function(){ filmEls.forEach(function(el){ el.classList.add("film-in"); }); }, 4200);
+  } else {
+    filmEls.forEach(function(el){ el.classList.add("film-in"); });
+  }
+
   /* ---------------- 数字滚动 ---------------- */
   function runCount(el){
     var target = parseFloat(el.dataset.count);
@@ -1976,13 +2189,41 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
     d.steps.forEach(function(s){
       var li = document.createElement("li"); li.textContent = s; list.appendChild(li);
     });
-    var img = $("#c-img");
+    var img = $("#c-img"), filesEl = $("#c-files");
     img.onerror = function(){
       if (img.getAttribute("src") !== "assets/sop-files.png?v=3") img.src = "assets/sop-files.png?v=3";
     };
     img.classList.toggle("is-tall", !!d.tall);
-    if (d.img){ img.src = d.img; img.style.display = "block"; img.alt = d.title; }
-    else { img.removeAttribute("src"); img.style.display = "none"; }
+    img.classList.remove("case-film");
+    if (d.files){
+      filesEl.innerHTML = "";
+      var head = document.createElement("div"); head.className = "fl-head";
+      head.innerHTML = "归档文件清单 <span>" + d.files.length + " 项</span>";
+      filesEl.appendChild(head);
+      var ul = document.createElement("ul");
+      d.files.forEach(function(f){
+        var li = document.createElement("li");
+        var ico = document.createElement("i"); ico.className = "fl-ico " + f[1];
+        ico.textContent = f[1] === "zip" ? "Z" : (f[1] === "xls" ? "X" : "W");
+        li.appendChild(ico);
+        li.appendChild(document.createTextNode(f[0]));
+        if (f[2]){
+          var tag = document.createElement("span"); tag.className = "fl-tag"; tag.textContent = f[2];
+          li.appendChild(tag);
+        }
+        ul.appendChild(li);
+      });
+      filesEl.appendChild(ul);
+      filesEl.hidden = false;
+      img.removeAttribute("src"); img.style.display = "none";
+    } else if (d.img){
+      filesEl.hidden = true;
+      img.src = d.img; img.style.display = "block"; img.alt = d.title;
+      void img.offsetWidth; img.classList.add("case-film");
+    } else {
+      filesEl.hidden = true;
+      img.removeAttribute("src"); img.style.display = "none";
+    }
     caseEl.classList.add("on");
     document.body.classList.add("locked");
     caseEl.scrollTop = 0;
@@ -2225,6 +2466,33 @@ html[data-theme="dark"] .case-img{filter:brightness(.88)}
       if (el) io3.observe(el);
     });
   }
+
+
+  /* ---------------- HUD: interaction labels and feedback ---------------- */
+  [[".work-item","OPEN CASE ↗"],[".gal-item","VIEW ↗"],[".vid-card","PLAY ▶"]].forEach(function(pair){
+    $$(pair[0]).forEach(function(el){
+      if (el.querySelector(".hud-chip")) return;
+      var s = document.createElement("span");
+      s.className = "hud-chip"; s.textContent = pair[1];
+      var host = pair[0] === ".work-item" ? (el.querySelector(".wi-fig") || el) : el;
+      host.appendChild(s);
+    });
+  });
+  var toastEl = $("#hud-toast"), toastTimer = null;
+  function hudToast(msg){
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("on"); }, 1700);
+  }
+  themeBtn.addEventListener("click", function(){
+    var now = document.documentElement.getAttribute("data-theme");
+    hudToast("SYSTEM / " + (now === "dark" ? "DARK MODE" : "LIGHT MODE"));
+  });
+  $$(".menu nav a").forEach(function(a){
+    a.addEventListener("click", function(){ hudToast("NAV / " + a.textContent.trim()); });
+  });
 
   /* ---------------- 磁吸 ---------------- */
   if (fine && !reduce){
